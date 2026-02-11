@@ -1,0 +1,172 @@
+body {
+  height: 100vh;
+}
+
+#header-nav-container {
+  width: 80%;
+}
+
+#main-contents-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  border-top: 4px solid gold ;
+  border-bottom: 4px solid gold;
+  overflow: hidden;
+}
+
+.main-contents {
+  width: 100%;
+  height: 100%;
+  display: none;
+  background-position: center;
+  background-size: cover;
+  background-attachment: local;
+}
+
+.main-contents.activated {
+  display: block;
+}
+
+.for-blurry-only {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background-color: hsla(0, 0%, 0%, 0.094);
+  backdrop-filter: blur(6px);
+}
+
+#page1 {
+  background-image: url(IMAGES/SAITAMA_BG.jpg);
+}
+
+#page2 {
+  background-image: url(IMAGES/FUBUKI_BG.png);
+}
+
+#page3 {
+  background-image: url(IMAGES/TATSUMAKI_BG.jpg);
+}
+
+#page4 {
+  background-image: url(IMAGES/GAROU_BG.jpg);
+}
+
+#page5 {
+  background-image: url(IMAGES/GENOS_BG.jpg);
+}
+
+.title-container {
+  height: 20%;
+}
+
+.story-contents-container {
+  height: 80%;
+  padding: 0 5rem;
+}
+
+.title-container,
+.story-contents-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title-name {
+  position: relative;
+  font-size: 4rem;
+  color: hsl(16, 100%, 50%);
+  text-shadow: 0 0 3px black;
+}
+
+.char-story {
+  position: relative;
+  font-size: 1.8rem;
+  text-align: center;
+  color: orangered;
+  text-shadow: 0 0 3px black;
+
+}
+
+.title-name::after,
+.char-story::after {
+  position: absolute;
+  top: 0;
+  left: 6px;
+  color: gold;
+  white-space: wrap;
+}
+
+#saitama-title::after {
+  content: "SAITAMA";
+}
+
+#fubuki-title::after {
+  content: "FUBUKI";
+}
+
+#tatsumaki-title::after {
+  content: "TATSUMAKI";
+}
+
+#garou-title::after {
+  content: "GAROU";
+}
+
+#genos-title::after {
+  content: "GENOS";
+}
+
+#saitama-story::after {
+  content: "Saitama is an average, bored salaryman turned overwhelmingly powerful hero. After intense, daily training 100 push-ups, sit-ups, squats, and a 10km run he broke his limiter, becoming strong enough to defeat any enemy with one punch. Despite his strength, he suffers from an existential crisis due to lack of challenge.";
+}
+
+#fubuki-story::after {
+  content: "Fubuki, known by her hero alias 'Blizzard of Hell'is a B-Class Rank 1 professional hero in One-Punch Man. She is a powerful esper (psychic) and the younger sister of the S-Class Rank 2 hero, Tatsumaki.";
+}
+
+#tatsumaki-story::after {
+  content: "Tatsumaki, the 'Tornado of Terror,'' is One-Punch Man's Rank 2 S-Class hero and a tremendously powerful esper. Kidnapped as a child for study, she was rescued by the hero Blast, who taught her to rely only on herself to protect others. This traumatizing event fuels her arrogant, independent personality, intense protectiveness over her sister, Fubuki, and extreme dedication to destroying monsters.";
+}
+
+
+#garou-story::after {
+  content: "Garou is a former, prodigy disciple of Bang turned 'Hero Hunter' who seeks to become the ultimate monster to flip the world's unfair 'heroes vs. villains' narrative. Driven by childhood bullying and sympathy for the underdog, he battles S-Class heroes, evolving through extreme combat to become a Human Monster.";
+}
+
+#genos-story::after {
+  content: "Genos is a 19-year-old cyborg in One-Punch Man dedicated to destroying the 'Mad Cyborg' that killed his family. Saved by Dr. Kuseno and transformed into a fighting machine, he becomes Saitama's devoted disciple to learn the secret to true strength after witnessing his power firsthand.";
+}
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 2rem;
+  background-color: hsla(0, 0%, 0%, 0.158);
+  backdrop-filter: blur(10px);
+  border: 2px solid hsl(51, 100%, 50%);
+  color: hsl(51, 100%, 50%);
+  border-radius: 10px;
+  box-shadow: 0 0 10px hsl(0, 0%, 0%);
+  transition: 0.5s ease-in all;
+}
+
+.slider-btn:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.1s ease-in all;
+}
+
+#prev-btn {
+  left: 18px;
+}
+
+#next-btn {
+  right: 18px;
+}
+

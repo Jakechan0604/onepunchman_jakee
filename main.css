@@ -1,0 +1,145 @@
+@font-face {
+  font-family: "GRAVITAS";
+  src: url(GravitasOne-Regular.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 150vh;
+  font-size: 10px;
+  font-family: "GRAVITAS";
+  background-color: rgb(43, 43, 43);
+}
+
+#header {
+  width: 100%;
+  height: 15vh;
+  padding: 0.5rem;
+}
+
+#header-contents-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-contents {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#header-logo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 0 5px hsl(0, 0%, 0%));
+}
+
+#header-logo-container {
+  width: 20%;
+}
+
+#header-nav-container {
+  width: 70%;
+}
+
+#links-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding-top: 1rem;
+}
+
+.header-links {
+  list-style-type: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  display: block;
+  transition: 1s ease-out all;
+}
+
+.header-links:hover {
+  cursor: pointer;
+  transform: scale(1.4);
+  transition: 0.2s ease-in all;
+}
+
+.actual-links {
+  position: relative;
+  color: orangered;
+  text-shadow: 0 0 5px hsl(0, 0%, 0%);
+}
+
+.actual-links:hover {
+  color: hsl(16, 100%, 50%);
+}
+
+#home::after,
+#characters::after,
+#story::after {
+  position: absolute;
+  top: 0;
+  left: 3px;
+  color: hsl(51, 100%, 50%);
+}
+
+#home::after {
+  content: "HOME";
+}
+
+#characters::after {
+  content: "CHARACTERS";
+}
+
+#story::after {
+  content: "STORY";
+}
+
+#buttons-container {
+  width: 10%;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+}
+
+.form-btn {
+  width: 100%;
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-weight: bolder;
+  background-color: hsl(51, 100%, 50%);
+  transition: 1s ease-out all;
+  color: hsl(0, 0%, 100%);
+  text-shadow: 0 0 1px hsl(0, 0%, 0%);
+}
+
+#login-btn {
+  display: none;
+}
+
+.form-btn:hover {
+  cursor: pointer;
+  transition: 0.2s ease-out all;
+  background-color: hsl(23, 100%, 50%);
+}
+
+/*MAIN-CONTENTS-DESIGNS*/
+#main {
+  width: 100%;
+  height: 85vh;
+}

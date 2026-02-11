@@ -1,0 +1,132 @@
+body {
+  height: 100vh;
+}
+
+#header-nav-container {
+  width: 80%;
+}
+
+#main {
+  height: 85vh;
+  backdrop-filter: none;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+#main-contents-container {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-auto-rows: 100%;
+  padding: 1rem 2rem;
+  overflow: scroll;
+  gap: 2rem;
+}
+
+.profile-images {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 0 8px hsl(0, 0%, 0%));
+}
+
+.char-profile-boxes {
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: local;
+  border-radius: 20px;
+  overflow: hidden;
+  /* border: 4px solid gold; */
+  box-shadow: 0 0 10px hsl(0, 0%, 0%);
+}
+
+.char-profile-sub-container {
+  width: 100%;
+  height: 100%;
+  background-color: hsla(60, 100%, 50%, 0);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.char-name-container {
+  width: 100%;
+  height: 30%;
+  background-color: hsla(0, 0%, 0%, 0.135);
+  backdrop-filter: blur(5px);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.char-name-container {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.char-name {
+  position: relative;
+  font-size: 6rem;
+  color: hsl(16, 100%, 50%);
+  text-shadow: 0 0 3px hsl(0, 0%, 0%);
+}
+
+#saitama-name::after,
+#fubuki-name::after,
+#tatsumaki-name::after,
+#garou-name::after,
+#genos-name::after {
+  position: absolute;
+  top: 2px;
+  left: 5px;
+  color: hsl(51, 100%, 50%);
+}
+
+#saitama-name::after {
+  content: "SAITAMA";
+}
+
+#fubuki-name::after {
+  content: "FUBUKI";
+}
+
+#tatsumaki-name::after {
+  content: "TATSUMAKI";
+}
+
+#garou-name::after {
+  content: "GAROU";
+}
+
+#genos-name::after {
+  content: "GENOS";
+}
+
+/* #saitama-section {
+  background-image: url(/IMAGES/SAITAMA_BG.jpg);
+}
+
+#fubuki-section {
+  background-image: url(/IMAGES/FUBUKI_BG.png);
+}
+
+#tatsumaki-section {
+  background-image: url(/IMAGES/TATSUMAKI_BG.jpg);
+}
+
+#garou-section {
+  background-image: url(/IMAGES/GAROU_BG.jpg);
+}
+
+#genos-section {
+  background-image: url(/IMAGES/GENOS_BG.jpg);
+} */
